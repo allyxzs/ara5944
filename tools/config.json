@@ -1,0 +1,33 @@
+{
+ "n": 5944,
+ "name": "Water on the Property Curator",
+ "function": "Water reserve planner for the dry season",
+ "palette": "#ffb703",
+ "layout": "rail",
+ "port": 59440,
+ "defaults": [
+  46.0,
+  11.5,
+  2.0,
+  9.0
+ ],
+ "result": [
+  34.5,
+  3.83,
+  29.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (property water tasks)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 46 q12-12 24 0 q12 12 24 0 q12-12 24 0 q10 10 20 2 M14 74 q12-12 24 0 q12 12 24 0 q12-12 24 0 q10 10 20 2\" fill=\"none\" stroke=\"#ffb703\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M60 30 V14 M48 22 l12-10 12 10\" fill=\"none\" stroke=\"#ffb703\" stroke-width=\"5\" stroke-linejoin=\"round\"/></svg>"
+}
